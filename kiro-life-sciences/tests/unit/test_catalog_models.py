@@ -75,13 +75,14 @@ def _pipeline_entry(**overrides) -> dict:
 class TestResourceCategory:
     """Tests for the ResourceCategory enum."""
 
-    def test_has_26_categories(self):
-        assert len(ResourceCategory) == 26
+    def test_has_27_categories(self):
+        assert len(ResourceCategory) == 27
 
     def test_all_expected_categories_present(self):
         expected = [
             "Genomics and Sequencing",
             "Cancer Genomics",
+            "Dataset Discovery",
             "Proteomics",
             "Pathways and Interactions",
             "Ontologies",

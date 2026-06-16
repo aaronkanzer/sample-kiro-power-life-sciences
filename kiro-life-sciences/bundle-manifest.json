@@ -2502,6 +2502,34 @@
         ],
         "credentials": [],
         "dependencies": []
+      },
+      {
+        "name": "life-sciences-scigantic",
+        "version": "0.1.0",
+        "pypiPackage": "life-sciences-scigantic",
+        "description": "MCP server for dataset discovery through Scigantic: search a catalog of public scientific datasets and read a schema card (file formats, columns, sample rows, loading code) for each one.",
+        "domain": "Dataset Discovery",
+        "databases": [
+          {
+            "name": "Scigantic",
+            "description": "Scigantic, a catalog of public scientific datasets (neuroimaging, genomics, single-cell, structural biology, physiology and more) with a schema card for each one: file formats, columns, sample rows and loading code.",
+            "apiBaseUrl": "https://api.scigantic.com",
+            "authRequired": false,
+            "credentialType": null,
+            "rateLimits": "No published limit; be considerate",
+            "license": "Catalog metadata is free to read; each dataset keeps its publisher's license, which the record states",
+            "exampleQueries": [
+              "Find public single-cell RNA-seq datasets of human cortex",
+              "Show the schema card and loading code for a dataset"
+            ],
+            "dataFormats": [
+              "JSON"
+            ],
+            "url": "https://scigantic.com/"
+          }
+        ],
+        "credentials": [],
+        "dependencies": []
       }
     ],
     "skills": [
@@ -3204,6 +3232,34 @@
         ],
         "usageInstructions": "Install life-sciences-cancergenomics MCP server. No authentication required.",
         "mcpServer": "life-sciences-cancergenomics",
+        "mcpServerInstalled": false,
+        "credentialsConfigured": false,
+        "status": "needs_setup",
+        "crossReferences": [],
+        "apiBaseUrl": null,
+        "rateLimits": null,
+        "license": null,
+        "exampleQueries": null,
+        "workflowLanguage": null,
+        "sourceRepository": null,
+        "pipelineVersion": null,
+        "requiredInputs": null,
+        "expectedOutputs": null
+      },
+      {
+        "id": "scigantic",
+        "name": "Scigantic",
+        "description": "Scigantic, a catalog of public scientific datasets (neuroimaging, genomics, single-cell, structural biology, physiology and more) with a schema card for each one: file formats, columns, sample rows and loading code.",
+        "category": "Dataset Discovery",
+        "resourceType": "database",
+        "url": "https://scigantic.com/",
+        "authRequired": false,
+        "credentialType": null,
+        "dataFormats": [
+          "JSON"
+        ],
+        "usageInstructions": "Install life-sciences-scigantic MCP server. No authentication required.",
+        "mcpServer": "life-sciences-scigantic",
         "mcpServerInstalled": false,
         "credentialsConfigured": false,
         "status": "needs_setup",
